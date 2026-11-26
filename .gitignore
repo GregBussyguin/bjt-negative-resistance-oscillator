@@ -1,0 +1,9 @@
+# LTspice simulation
+*.raw
+*.log
+*.net
+*.op.raw
+
+# System
+.DS_Store
+Thumbs.db
